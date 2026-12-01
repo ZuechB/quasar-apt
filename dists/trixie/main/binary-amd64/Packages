@@ -1,0 +1,843 @@
+Package: labwc-fx
+Architecture: amd64
+Version: 0.20.3-1~quasar13+5
+Priority: optional
+Section: x11
+Maintainer: Quasar build <build@quasar.invalid>
+Installed-Size: 622
+Depends: libc6 (>= 2.38), libcairo2 (>= 1.14.0), libglib2.0-0t64 (>= 2.68.0+git20210214), libinput10 (>= 1.28.0), libpango-1.0-0 (>= 1.44.3), libpangocairo-1.0-0 (>= 1.22.0), libpixman-1-0 (>= 0.25.2), libpng16-16t64 (>= 1.6.46), librsvg2-2 (>= 2.46.0), libscenefx-0.5 (>= 0.5+ds), libsfdo0 (>= 0.1.3), libwayland-server0 (>= 1.23.0), libwlroots-0.20 (>= 0.20.0~), libxcb-ewmh2 (>= 0.4.2), libxcb1, libxkbcommon0 (>= 1.0.0), libxml2 (>= 2.7.4)
+Filename: pool/main/labwc-fx/labwc-fx_0.20.3-1~quasar13+5_amd64.deb
+Size: 231976
+MD5sum: 03ae18ab71f762988aae6c850a4902c6
+SHA1: c63a15fc9dfad82b7696e652648f9b61a75ffca7
+SHA256: b5f7633ce37375543ba9b834a5327f11ef313f665bd22ed33e095fae97063031
+SHA512: 19dbe121e6da0cbf064f0a8162b74c1867584fbe23d03784f698fd196da3cd1d9ff469d4a6806bd1966d51a71608aea9eade7a3d5c9e5e612e482730fef18b0a
+Homepage: https://labwc.github.io/
+Description: labwc with window effects (SceneFX) for Quasar
+ Quasar's second build of labwc: the same compositor and configuration, rendered
+ through SceneFX's GLES2 renderer so it can draw glass, Mica, rounded corners and
+ window motion. Only the /usr/bin/labwc-fx program: configuration, themes and the
+ labwc command (labwc -r, labwc --exit) come from the labwc package.
+ .
+ It needs a GPU with OpenGL ES 2. Quasar's session runs stock labwc instead on the
+ software path and while HDR (Vulkan) is on.
+
+Package: labwc
+Architecture: amd64
+Version: 0.20.3-1~quasar13+3
+Priority: optional
+Section: x11
+Maintainer: Lab Wayland Compositor Team <team+labwc@tracker.debian.org>
+Installed-Size: 843
+Depends: libc6 (>= 2.38), libcairo2 (>= 1.14.0), libglib2.0-0t64 (>= 2.68.0+git20210214), libinput10 (>= 1.28.0), libpango-1.0-0 (>= 1.44.3), libpangocairo-1.0-0 (>= 1.22.0), libpixman-1-0 (>= 0.19.6), libpng16-16t64 (>= 1.6.46), librsvg2-2 (>= 2.46.0), libsfdo0 (>= 0.1.3), libwayland-client0 (>= 1.20.0), libwayland-cursor0 (>= 1.0.2), libwayland-server0 (>= 1.23.0), libwlroots-0.20 (>= 0.20.0~), libxcb-ewmh2 (>= 0.4.2), libxcb1, libxkbcommon0 (>= 1.0.0), libxml2 (>= 2.7.4)
+Suggests: foot | alacritty | x-terminal-emulator, kanshi, mako-notifier, swaybg, swayidle, waybar, xwayland
+Filename: pool/main/labwc/labwc_0.20.3-1~quasar13+3_amd64.deb
+Size: 279244
+MD5sum: 4d778fe9214ffc3064f06663ed564bbf
+SHA1: e097d7dad2fd9d6fb14fd2527a737ccd023bfb8b
+SHA256: 679a8e8ff28109acdce100250b3b85f90975a64002a4e401623bf1caba622bce
+SHA512: 57d0a7478fb652ba910e1e74e5823b1f78c98de381f0a51e4747a8e3a9d5f7e8802a6cffb20c0ab6b82be1c8f8be12e927575b08572f8dcac1ac2a895a298b5e
+Homepage: https://labwc.github.io/
+Description: window-stacking Wayland compositor
+ Labwc is a wlroots-based window-stacking compositor for wayland, inspired by
+ openbox.
+ .
+ It is light-weight and independent with a focus on simply stacking windows
+ well and rendering some window decorations. It takes a no-bling/frills
+ approach and says no to features such as icons (except window buttons),
+ animations, decorative gradients and any other options not required to
+ reasonably render common themes. It relies on clients for panels, screenshots,
+ wallpapers and so on to create a full desktop environment.
+
+Package: labwc
+Architecture: amd64
+Version: 0.20.3-1~quasar13+5
+Priority: optional
+Section: x11
+Maintainer: Lab Wayland Compositor Team <team+labwc@tracker.debian.org>
+Installed-Size: 900
+Depends: libc6 (>= 2.38), libcairo2 (>= 1.14.0), libglib2.0-0t64 (>= 2.68.0+git20210214), libinput10 (>= 1.28.0), libpango-1.0-0 (>= 1.44.3), libpangocairo-1.0-0 (>= 1.22.0), libpixman-1-0 (>= 0.19.6), libpng16-16t64 (>= 1.6.46), librsvg2-2 (>= 2.46.0), libsfdo0 (>= 0.1.3), libwayland-client0 (>= 1.20.0), libwayland-cursor0 (>= 1.0.2), libwayland-server0 (>= 1.23.0), libwlroots-0.20 (>= 0.20.0~), libxcb-ewmh2 (>= 0.4.2), libxcb1, libxkbcommon0 (>= 1.0.0), libxml2 (>= 2.7.4)
+Suggests: foot | alacritty | x-terminal-emulator, kanshi, mako-notifier, swaybg, swayidle, waybar, xwayland
+Filename: pool/main/labwc/labwc_0.20.3-1~quasar13+5_amd64.deb
+Size: 302116
+MD5sum: 9f29199d1aa77f358420a1cd1180ed4a
+SHA1: 1e75971bce23b87c6fb6fe595f43a6dc4a9792f0
+SHA256: 0447cc11644854e2c334bfead5d2be87c32f28e0277e2442b58a779615ace87a
+SHA512: 6f3b862ae88723b8134d3ac965016aba450ca8c393bbfd100e7bd32bb9376c81a968a0ce92aa22940dde340a4aa2650a1238800021a59a216c107e1f13a2c8db
+Homepage: https://labwc.github.io/
+Description: window-stacking Wayland compositor
+ Labwc is a wlroots-based window-stacking compositor for wayland, inspired by
+ openbox.
+ .
+ It is light-weight and independent with a focus on simply stacking windows
+ well and rendering some window decorations. It takes a no-bling/frills
+ approach and says no to features such as icons (except window buttons),
+ animations, decorative gradients and any other options not required to
+ reasonably render common themes. It relies on clients for panels, screenshots,
+ wallpapers and so on to create a full desktop environment.
+
+Package: libpixman-1-0
+Architecture: amd64
+Version: 0.46.4-1~quasar13+3
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: pixman
+Maintainer: Debian X Strike Force <debian-x@lists.debian.org>
+Installed-Size: 753
+Depends: libc6 (>= 2.29)
+Filename: pool/main/libpixman-1-0/libpixman-1-0_0.46.4-1~quasar13+3_amd64.deb
+Size: 261532
+MD5sum: 6aa7e352e9bb58486bbc3cea047c6edc
+SHA1: abc2267a4a503d7d849fd1212ed94f3c22e33bb2
+SHA256: fee938811e723152beeec13880b138d6f8249d4137cddb01684dbd7be5929800
+SHA512: 5dc02d81eaaaba2053d001bc9b0752534c5afd4baedc21e75aa323f46ea05fe2f79b24747ab6c697bb798e4204d79d167bc8a3ba97bdbcf71bff9747a66bca95
+Homepage: http://pixman.org/
+Description: pixel-manipulation library for X and cairo
+ A library for manipulating pixel regions -- a set of Y-X banded
+ rectangles, image compositing using the Porter/Duff model
+ and implicit mask generation for geometric primitives including
+ trapezoids, triangles, and rectangles.
+
+Package: libpixman-1-0
+Architecture: amd64
+Version: 0.46.4-1~quasar13+5
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: pixman
+Maintainer: Debian X Strike Force <debian-x@lists.debian.org>
+Installed-Size: 753
+Depends: libc6 (>= 2.29)
+Filename: pool/main/libpixman-1-0/libpixman-1-0_0.46.4-1~quasar13+5_amd64.deb
+Size: 261536
+MD5sum: f0bd36b3dc03206a12cee03f4660e093
+SHA1: 75c926b8c3ce544a0bb4c0c15e06b2915c2df1ea
+SHA256: 594f53d7e010addb33beb94a2f342c5b003ab1d63020783d9d681850b86bfe9e
+SHA512: 666598d0dc4937511aa781ceca0d18e650cb53b5d8979487fa728b966be295a98631d5b009eadf88ffbebd00fed196469bccea339ee683845545d3b5f4386af5
+Homepage: http://pixman.org/
+Description: pixel-manipulation library for X and cairo
+ A library for manipulating pixel regions -- a set of Y-X banded
+ rectangles, image compositing using the Porter/Duff model
+ and implicit mask generation for geometric primitives including
+ trapezoids, triangles, and rectangles.
+
+Package: libscenefx-0.5
+Architecture: amd64
+Version: 0.5+ds-1~quasar13+5
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: scenefx
+Maintainer: Damian Daniel <damian@danielovci.net>
+Installed-Size: 200
+Depends: libc6 (>= 2.29), libdrm2 (>= 2.4.119), libegl1, libgbm1 (>= 7.11~1), libgles2, liblcms2-2 (>= 2.6), libpixman-1-0 (>= 0.44.0), libwayland-server0 (>= 1.24.0), libwlroots-0.20 (>= 0.20.0~)
+Filename: pool/main/libscenefx-0.5/libscenefx-0.5_0.5+ds-1~quasar13+5_amd64.deb
+Size: 66748
+MD5sum: fb7b0d46995ffd3110bd7c45c4218469
+SHA1: 4c511353ad781ea8a6b48ef94806571e93c5b617
+SHA256: aa7551220cbdb3d52cf55aa0b8686e293bab8aba3d75ffedcdb038a3db90d62d
+SHA512: 45326e9fa97142e00d1631045da649540bccbb58b4ffc489afb11fbf6cd978b49b8ca955bfa8886f1bce76440f3cb486bbfad88e13574c5e81f0b09584a29622
+Homepage: https://github.com/wlrfx/scenefx
+Description: wlroots scene-graph renderer with eye-candy effects (shared library)
+ SceneFX replaces the renderer behind the wlroots scene-graph API with a
+ custom FX renderer, adding effects such as blur, drop shadows, and
+ rounded corners to surfaces in Wayland compositors, while keeping the
+ simplicity of the original scene API.
+ .
+ This package contains the shared library.
+
+Package: libwlroots-0.20
+Architecture: amd64
+Version: 0.20.2-1~quasar13+3
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: wlroots
+Maintainer: Sway and related packages team <team+swaywm@tracker.debian.org>
+Installed-Size: 1439
+Depends: libc6 (>= 2.38), libdisplay-info2 (>= 0.2.0), libdrm2 (>= 2.4.119), libegl1, libgbm1 (>= 21.1.0), libgles2, libinput10 (>= 1.26.0), liblcms2-2 (>= 2.6), libliftoff0 (>= 0.4.1), libpixman-1-0 (>= 0.44.0), libseat1 (>= 0.5.0), libudev1 (>= 183), libvulkan1 (>= 1.2.131.2), libwayland-client0 (>= 1.24), libwayland-server0 (>= 1.24.0), libxcb-composite0, libxcb-dri3-0 (>= 1.13), libxcb-errors0 (>= 1.0.1), libxcb-ewmh2 (>= 0.4.2), libxcb-icccm4 (>= 0.4.2), libxcb-present0, libxcb-render-util0, libxcb-render0, libxcb-res0 (>= 1.10), libxcb-shm0 (>= 1.10), libxcb-xfixes0 (>= 1.15), libxcb-xinput0 (>= 1.17.0), libxcb1, libxkbcommon0 (>= 1.8.0)
+Filename: pool/main/libwlroots-0.20/libwlroots-0.20_0.20.2-1~quasar13+3_amd64.deb
+Size: 436036
+MD5sum: 1655423b320834eb9e1329513ca3a254
+SHA1: 377a4d2733419e5701958f5c2f7491be10dd931e
+SHA256: bf1c08307193ec30f3df25c661daa69e91766b7b7a731b05d8557d7af18c00ad
+SHA512: 1a236e6bcfb7f522f6ddda36cd632f0db857633ad2af329212c9470118c75792b87a5286b9388d3f288e572f8ce1951493ae3df810a42ac7a6f6beef4deab72c
+Homepage: https://gitlab.freedesktop.org/wlroots/wlroots/
+Description: Modular wayland compositor library - shared library
+ wlroots is a set of pluggable, composable modules to build a Wayland
+ compositor.
+ .
+ This package contains the shared library.
+
+Package: libwlroots-0.20
+Architecture: amd64
+Version: 0.20.2-1~quasar13+5
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: wlroots
+Maintainer: Sway and related packages team <team+swaywm@tracker.debian.org>
+Installed-Size: 1439
+Depends: libc6 (>= 2.38), libdisplay-info2 (>= 0.2.0), libdrm2 (>= 2.4.119), libegl1, libgbm1 (>= 21.1.0), libgles2, libinput10 (>= 1.26.0), liblcms2-2 (>= 2.6), libliftoff0 (>= 0.4.1), libpixman-1-0 (>= 0.44.0), libseat1 (>= 0.5.0), libudev1 (>= 183), libvulkan1 (>= 1.2.131.2), libwayland-client0 (>= 1.24), libwayland-server0 (>= 1.24.0), libxcb-composite0, libxcb-dri3-0 (>= 1.13), libxcb-errors0 (>= 1.0.1), libxcb-ewmh2 (>= 0.4.2), libxcb-icccm4 (>= 0.4.2), libxcb-present0, libxcb-render-util0, libxcb-render0, libxcb-res0 (>= 1.10), libxcb-shm0 (>= 1.10), libxcb-xfixes0 (>= 1.15), libxcb-xinput0 (>= 1.17.0), libxcb1, libxkbcommon0 (>= 1.8.0)
+Filename: pool/main/libwlroots-0.20/libwlroots-0.20_0.20.2-1~quasar13+5_amd64.deb
+Size: 436032
+MD5sum: cd4069e37aa5643a0188de1e55241f1f
+SHA1: a540034c50541d30903fb81106cea43a786bd1bd
+SHA256: 6454182f6036c756b129ce434751af0da2d8d73e41fe6895f7e4dfcd97a8e879
+SHA512: 8483bbbaa2030fcc835ecaf4517d0d62caf1633777c40dea27ce39753cb110f994c78a2079bf7229e83a50c0d11334a0789900ec8b32cd11e73d91af458be767
+Homepage: https://gitlab.freedesktop.org/wlroots/wlroots/
+Description: Modular wayland compositor library - shared library
+ wlroots is a set of pluggable, composable modules to build a Wayland
+ compositor.
+ .
+ This package contains the shared library.
+
+Package: nebula-photo
+Architecture: amd64
+Version: 0.1.0
+Priority: optional
+Section: misc
+Maintainer: Quasar <packages@quasar.invalid>
+Installed-Size: 5031
+Depends: libqt6core6t64 (>= 6.8.2+dfsg-9+deb13u2), libqt6gui6 (>= 6.8.2+dfsg-9+deb13u2), libqt6network6 (>= 6.8.2+dfsg-9+deb13u2), libqt6qml6 (>= 6.8.2+dfsg-7), libqt6quick6 (>= 6.8.2+dfsg-7), libc6 (>= 2.41-12+deb13u5), libgcc-s1 (>= 14.2.0-19), libheif1 (>= 1.23.6-2~deb13u1), libjxl0.11 (>= 0.11.2-0.1~deb13u3), libc6-i386 (>= 2.41-12+deb13u5), libstdc++6 (>= 14.2.0-19), zlib1g (>= 1:1.3.dfsg+really1.3.1-1+deb13u1), qml6-module-qtquick, qml6-module-qtquick-window, qml6-module-qtquick-shapes, qml6-module-qtqml-models, qml6-module-qt-labs-folderlistmodel, qt6-wayland | qt6-qpa-plugins, qt6-image-formats-plugins
+Filename: pool/main/nebula-photo/nebula-photo_0.1.0_amd64.deb
+Size: 821608
+MD5sum: 30623b753ace1ab1f778a0d23a30410b
+SHA1: 3563acf3eb3fef470a6775c64c301b1078e3f6e5
+SHA256: a2ee1a90c5f06191601d617a436f3ddc9e57531b6ba134efdc83878aadc795ce
+SHA512: fb864e85fb4dabb6c552f323101b5e495b256b57f87f2dc8e4f1ef47417f7c815790679d6772004fb1a137c55403603827a5c99a328218bb9a9b86835be77694
+Homepage: https://github.com/ZuechB/ZuechOS
+Description: Nebula Photo, the photo editor
+ Edit photos, paint and draw in layers, with AI that runs on the PC: remove 
+ backgrounds, erase objects, select what you click. Part of the Nebula 
+ family. Photos never leave the PC unless you add your own cloud key and say 
+ yes for that photo.
+
+Package: nebula-sheets
+Architecture: amd64
+Version: 0.1.0
+Priority: optional
+Section: misc
+Maintainer: Quasar <packages@quasar.invalid>
+Installed-Size: 3766
+Depends: libc6 (>= 2.41-12+deb13u5), libqt6core6t64 (>= 6.8.2+dfsg-9+deb13u2), libqt6gui6 (>= 6.8.2+dfsg-9+deb13u2), libqt6network6 (>= 6.8.2+dfsg-9+deb13u2), libqt6qml6 (>= 6.8.2+dfsg-7), libqt6quick6 (>= 6.8.2+dfsg-7), libgcc-s1 (>= 14.2.0-19), libc6-i386 (>= 2.41-12+deb13u5), libstdc++6 (>= 14.2.0-19), zlib1g (>= 1:1.3.dfsg+really1.3.1-1+deb13u1), qml6-module-qtquick, qml6-module-qtquick-window, qml6-module-qtquick-shapes, qml6-module-qtqml-models, qml6-module-qt-labs-folderlistmodel, qt6-wayland | qt6-qpa-plugins, fonts-crosextra-carlito, fonts-crosextra-caladea, fonts-liberation2
+Filename: pool/main/nebula-sheets/nebula-sheets_0.1.0_amd64.deb
+Size: 598156
+MD5sum: 8226982de3885519450e3218b7c5ed11
+SHA1: 5304ad95371063d4489b5ba7215a633d2be03f0a
+SHA256: d90f07243f27a79faaffbd34b6e5d9f7402245517634fe3de9f231726fc2a6aa
+SHA512: 7c0a9ec3ce5978cf4a7bd5555f179d5cbc8fc20d1fd65dc6b23902d922ecdb8758b428fa768b4ad29de2886c46ca988e4249dddd533f16605b47ae0808ecd9e3
+Homepage: https://github.com/ZuechB/ZuechOS
+Description: Nebula Sheets, the spreadsheet
+ Spreadsheets that work with Excel files: formulas, formatting, charts and 
+ pivot tables, fast on modest hardware. Part of the Nebula office suite. 
+ Nothing leaves the PC: no telemetry, no macros, no online data.
+
+Package: plymouth-theme-quasar
+Architecture: all
+Version: 0.22.0
+Priority: optional
+Section: misc
+Maintainer: Quasar <packages@quasar.invalid>
+Installed-Size: 618
+Depends: plymouth, initramfs-tools
+Filename: pool/main/plymouth-theme-quasar/plymouth-theme-quasar_0.22.0_all.deb
+Size: 586752
+MD5sum: 89b8bc798fd552c385f40c84a886549c
+SHA1: 3ac14dd331be26085de8553359aaa90e8729ca72
+SHA256: b23974243276512b98a09a33b87b7ba2f479f53a34c4c93b983ecfe2ae5093c6
+SHA512: 3e9cbb84028ddb250c189b1e696bdf05946c12d787443c623ea283fb1112bc93b2937e2577943f13ff2f496451a4b9a04a901ab29b4598e8e1ed603025eddd76
+Homepage: https://github.com/ZuechB/ZuechOS
+Description: Quasar's boot splash
+ The "Quasar ignition" Plymouth theme: the quasar forms at the center of the 
+ screen while the PC starts.
+
+Package: plymouth-theme-quasar
+Architecture: all
+Version: 0.24.0
+Priority: optional
+Section: misc
+Maintainer: Quasar <packages@quasar.invalid>
+Installed-Size: 618
+Depends: plymouth, initramfs-tools
+Filename: pool/main/plymouth-theme-quasar/plymouth-theme-quasar_0.24.0_all.deb
+Size: 586716
+MD5sum: 03386f78f1a7d5e952d7026a777bd1e7
+SHA1: 8d677ef291d55d88350ac77ebe5452385c015c5c
+SHA256: 8e53a069dfeff80eb3fcc6d8ac5468806ad930f103aaa3556a77160d356729ee
+SHA512: 79ee6ef32b82efb44e25d4ddfca852582009da7673ab555eac6ce77b7512106116490155becd13ce503ec6236a723cd9d17cdbbf4c12764d17c0d2264887d126
+Homepage: https://github.com/ZuechB/ZuechOS
+Description: Quasar's boot splash
+ The "Quasar ignition" Plymouth theme: the quasar forms at the center of the 
+ screen while the PC starts.
+
+Package: plymouth-theme-quasar
+Architecture: all
+Version: 0.26.0
+Priority: optional
+Section: misc
+Maintainer: Quasar <packages@quasar.invalid>
+Installed-Size: 618
+Depends: plymouth, initramfs-tools
+Filename: pool/main/plymouth-theme-quasar/plymouth-theme-quasar_0.26.0_all.deb
+Size: 586764
+MD5sum: 0fc55f17a644d14b6536178c29dcb2bd
+SHA1: e658c1045e82201418c1e3c8a3bc803cf99a3485
+SHA256: 50a73a7121dca73609f59f0ef0a573d1d32b1940318273019a5ca257faab230b
+SHA512: eec749ba08dd7ce0745542c642900aeef5cb2adf1d0808ed916049f915746c00a1339d4afa7a9c2be86049b04da0828c44053ce0fa21e13b6ff93cee48bba19e
+Homepage: https://github.com/ZuechB/ZuechOS
+Description: Quasar's boot splash
+ The "Quasar ignition" Plymouth theme: the quasar forms at the center of the 
+ screen while the PC starts.
+
+Package: quasar-base
+Architecture: all
+Version: 0.22.0
+Priority: optional
+Section: misc
+Maintainer: Quasar <packages@quasar.invalid>
+Installed-Size: 4571
+Depends: python3, python3-jeepney, python3-nacl, python3-cryptography, publicsuffix, quickshell (>= 0.3), labwc, xwayland, greetd, foot, wlr-randr, grim, slurp, wl-clipboard, wlsunset, brightnessctl, libnotify-bin, qt6-wayland, qml6-module-qtquick, qml6-module-qtquick-window, qml6-module-qtquick-shapes, qml6-module-qtquick-effects, qml6-module-qtquick-layouts, qml6-module-qtqml-workerscript, qml6-module-qtquick-templates, qml6-module-qt-labs-folderlistmodel, qt6-svg-plugins, qt6-image-formats-plugins, xdg-desktop-portal-wlr, xdg-desktop-portal-gtk, network-manager, systemd-resolved, nftables, dnsmasq-base, iw, passt, acl, polkitd, pkexec, flatpak, udisks2, gnome-keyring, libpam-gnome-keyring, 7zip, unattended-upgrades, systemd-timesyncd, fuse3, libfuse2t64, pulseaudio-utils, openssh-client, git, avahi-utils, libnss3-tools, curl, xdg-utils, desktop-file-utils, shared-mime-info, fontconfig, rfkill, openssl, btrfs-progs
+Filename: pool/main/quasar-base/quasar-base_0.22.0_all.deb
+Size: 1406612
+MD5sum: b703b566a1b7ada6e985bcf958220cc9
+SHA1: 5c6ab015c2321e856227aa26632f4fbf572d4610
+SHA256: 693979cb75dca0c19ed43470c95b2e8d367e07a0b64fc7e917ead85f25457299
+SHA512: 8dc1d2f15fd40bd0230f2e797ecd57c9e0e75666409122f510b467d29abb3847412b2e9bccb365bc273ecab85efdd87df43399bb97ef5adfa5e8c63fde4e3220
+Homepage: https://github.com/ZuechB/ZuechOS
+Description: Quasar's system and session
+ Quasar's helpers, services, firewall, network and update configuration, 
+ session scripts, fonts and settings. The QML that draws the desktop and the 
+ apps is quasar-shell's.
+
+Package: quasar-base
+Architecture: all
+Version: 0.24.0
+Priority: optional
+Section: misc
+Maintainer: Quasar <packages@quasar.invalid>
+Installed-Size: 4652
+Depends: python3, python3-jeepney, python3-nacl, python3-cryptography, publicsuffix, quickshell (>= 0.3), labwc, xwayland, greetd, foot, wlr-randr, grim, slurp, wl-clipboard, wlsunset, brightnessctl, libnotify-bin, qt6-wayland, qml6-module-qtquick, qml6-module-qtquick-window, qml6-module-qtquick-shapes, qml6-module-qtquick-effects, qml6-module-qtquick-layouts, qml6-module-qtqml-workerscript, qml6-module-qtquick-templates, qml6-module-qt-labs-folderlistmodel, qt6-svg-plugins, qt6-image-formats-plugins, xdg-desktop-portal-wlr, xdg-desktop-portal-gtk, network-manager, systemd-resolved, nftables, dnsmasq-base, iw, passt, acl, polkitd, pkexec, flatpak, udisks2, gnome-keyring, libpam-gnome-keyring, 7zip, unattended-upgrades, systemd-timesyncd, fuse3, libfuse2t64, pulseaudio-utils, openssh-client, git, avahi-utils, libnss3-tools, curl, xdg-utils, desktop-file-utils, shared-mime-info, fontconfig, rfkill, openssl, btrfs-progs
+Filename: pool/main/quasar-base/quasar-base_0.24.0_all.deb
+Size: 1424404
+MD5sum: b5f4bb26835880e74982d9dedd1c451c
+SHA1: 807203d0cbc805348044c9d39121f2f76dde8b8a
+SHA256: b5eee4249c7e77f732ba2e94e14ee498bfc60251be96a49fb92df67b2d0f5a89
+SHA512: 1f0010625a9f62cbbb245b6b5dec51765af32cb02fbbd68b815970bcd236697d71ac6066bf4d3429a596db898c3338b85d031144abead6bd91c7a7c591f19d42
+Homepage: https://github.com/ZuechB/ZuechOS
+Description: Quasar's system and session
+ Quasar's helpers, services, firewall, network and update configuration, 
+ session scripts, fonts and settings. The QML that draws the desktop and the 
+ apps is quasar-shell's.
+
+Package: quasar-base
+Architecture: all
+Version: 0.26.0
+Priority: optional
+Section: misc
+Maintainer: Quasar <packages@quasar.invalid>
+Installed-Size: 5220
+Depends: python3, python3-jeepney, python3-nacl, python3-cryptography, publicsuffix, quickshell (>= 0.3), labwc, xwayland, greetd, foot, wlr-randr, grim, slurp, wl-clipboard, wlsunset, brightnessctl, upower, wlopm, libnotify-bin, qt6-wayland, qml6-module-qtquick, qml6-module-qtquick-window, qml6-module-qtquick-shapes, qml6-module-qtquick-effects, qml6-module-qtquick-layouts, qml6-module-qtqml-workerscript, qml6-module-qtquick-templates, qml6-module-qt-labs-folderlistmodel, qt6-svg-plugins, qt6-image-formats-plugins, xdg-desktop-portal-wlr, xdg-desktop-portal-gtk, network-manager, systemd-resolved, nftables, dnsmasq-base, iw, passt, acl, polkitd, pkexec, flatpak, udisks2, fwupd, fwupd-signed, gnome-keyring, libpam-gnome-keyring, 7zip, unattended-upgrades, systemd-timesyncd, fuse3, libfuse2t64, pulseaudio-utils, pipewire-bin, openssh-client, git, avahi-utils, libnss3-tools, curl, xdg-utils, desktop-file-utils, shared-mime-info, fontconfig, rfkill, openssl, btrfs-progs, python3-gi, gir1.2-glib-2.0, dconf-gsettings-backend, gsettings-desktop-schemas
+Filename: pool/main/quasar-base/quasar-base_0.26.0_all.deb
+Size: 1551436
+MD5sum: 4efd733c4d3d694d8e2967a1db4b45d2
+SHA1: 62e28c9a54b3d83dc7efd2b0e0a231b567afe2b6
+SHA256: d70d8a43f8d347c4b3dde5127a5a4696c77b29b22ccb94e09c47627cda2fec05
+SHA512: 771aa84240a42f7fb36480775ffb9c6fa512a61b6e9e896f966bcc7eea6182255eb85718081f24b4d7d86b5b75136a2ff42d5d55f5bc2a9799b566af2511aa10
+Homepage: https://github.com/ZuechB/ZuechOS
+Description: Quasar's system and session
+ Quasar's helpers, services, firewall, network and update configuration, 
+ session scripts, fonts and settings. The QML that draws the desktop and the 
+ apps is quasar-shell's.
+
+Package: quasar-desktop
+Architecture: all
+Version: 0.22.0
+Priority: optional
+Section: misc
+Maintainer: Quasar <packages@quasar.invalid>
+Installed-Size: 0
+Depends: quasar-base (= 0.22.0), quasar-shell (= 0.22.0), plymouth-theme-quasar (= 0.22.0), quasar-native (= 0.22.0), quasar-legacy-apps (= 0.22.0), quasar-search-model (>= 1), quasar-gaming (= 0.22.0)
+Filename: pool/main/quasar-desktop/quasar-desktop_0.22.0_all.deb
+Size: 860
+MD5sum: 31ecb1cc037a46bcfe59f4ad77d43f04
+SHA1: 67381dbf15d057402f438b07a4c95757c1667242
+SHA256: e0d1e5627735bc358e83626acf2b14e098c87663e146ce6ab67ca8700f5425dc
+SHA512: 7a55bdf193e83bc161f866d4a455d6ba9bf9fcc4dec292a27c6d867f9504e76a571d3d701e3317140ad25ad7032283f76df482a36a50f0d547ecd2658d87ccef
+Homepage: https://github.com/ZuechB/ZuechOS
+Description: The Quasar desktop
+ Depends on every part of Quasar, so updates bring new parts along.
+
+Package: quasar-desktop
+Architecture: all
+Version: 0.24.0
+Priority: optional
+Section: misc
+Maintainer: Quasar <packages@quasar.invalid>
+Installed-Size: 0
+Depends: quasar-base (= 0.24.0), quasar-shell (= 0.24.0), plymouth-theme-quasar (= 0.24.0), quasar-native (= 0.24.0), quasar-legacy-apps (= 0.24.0), quasar-search-model (>= 1), quasar-gaming (= 0.24.0)
+Filename: pool/main/quasar-desktop/quasar-desktop_0.24.0_all.deb
+Size: 860
+MD5sum: c98ddb5e0cf92f2c6902fe9ceb4c9bd1
+SHA1: 2f5575fe72579f102c0be29b0f193cc74a2aa2d5
+SHA256: 883ec19c198940fc540ce74980591305aa1c38710fe5cf4cbbaff7e47848ed31
+SHA512: 41e0cf8a40944a69e799d74bb1044d48dd5ee2abbf931337eb6482243177610f21bc99265fc5ff23fc95c93517affd21a5f50bd8e1e10b4fa9ae2188a892643c
+Homepage: https://github.com/ZuechB/ZuechOS
+Description: The Quasar desktop
+ Depends on every part of Quasar, so updates bring new parts along.
+
+Package: quasar-desktop
+Architecture: all
+Version: 0.26.0
+Priority: optional
+Section: misc
+Maintainer: Quasar <packages@quasar.invalid>
+Installed-Size: 0
+Depends: quasar-base (= 0.26.0), quasar-shell (= 0.26.0), plymouth-theme-quasar (= 0.26.0), labwc-fx, quasar-native (= 0.26.0), quasar-legacy-apps (= 0.26.0), quasar-search-model (>= 1), quasar-gaming (= 0.26.0)
+Filename: pool/main/quasar-desktop/quasar-desktop_0.26.0_all.deb
+Size: 868
+MD5sum: ecd76ea1930ed5626ccde12c0fafcc6d
+SHA1: 4d5fe8d1fbed56fb965d7bde0d58878ea5260c14
+SHA256: 46fcf9b3126dc1e7fbf18f733d3dc0c62bcb640c14f19c8fd4f883e0be0ad6d0
+SHA512: 9272645a0c59d24d5f8582ba5c120c96759a30a0a1fa2815a6e9890ed6fc1ed27af2e19a54b2711aa6376c45d29b6345ed493945d5605fb9a25e3a22caab6e4c
+Homepage: https://github.com/ZuechB/ZuechOS
+Description: The Quasar desktop
+ Depends on every part of Quasar, so updates bring new parts along.
+
+Package: quasar-family-hub
+Architecture: all
+Version: 0.17.0
+Priority: optional
+Section: misc
+Maintainer: Quasar <packages@quasar.invalid>
+Installed-Size: 12366
+Depends: aspnetcore-runtime-10.0, postgresql-17, postgresql-client-17, quasar-base
+Filename: pool/main/quasar-family-hub/quasar-family-hub_0.17.0_all.deb
+Size: 3084768
+MD5sum: 27eb375b38501b3e17cf59f005da88c1
+SHA1: 046715971227c47e53bb83213732cf1d828c7f77
+SHA256: c4de477716e04b9438665a5a4a7db9336fcdf1fe43d0da6fa10b843cb0d08a2f
+SHA512: 73e9e57e2dd04b62916e7478aa6ee9666bc33659abeb16e501784a394c10deebedab867f6e56db95a9be81ca19ee038fc6ec8a482bcc816d83c2ce6b43a69ab9
+Homepage: https://github.com/ZuechB/ZuechOS
+Description: Family hub: Quasar Launcher's home server
+ Your family's own server for Quasar Launcher on your phones: lists, 
+ scanning, places and your smart home. One of Sites' apps: Sites › New 
+ site › Family hub hosts it, with its own PostgreSQL database, reached 
+ through your router, Cloudflare Tunnel, Tailscale Funnel or your own setup.
+
+Package: quasar-gaming
+Architecture: all
+Version: 0.22.0
+Priority: optional
+Section: misc
+Maintainer: Quasar <packages@quasar.invalid>
+Installed-Size: 2
+Filename: pool/main/quasar-gaming/quasar-gaming_0.22.0_all.deb
+Size: 1448
+MD5sum: 399f36b3091cf6592959b3c5e1921116
+SHA1: a3afd9fd6d95f20dd8b161eb1206b89998a91b5b
+SHA256: afe13fd40d2c53ed6cb5f5cba1c07fa8a1d7188b2f3e754bbd4fbdc932e2d8f4
+SHA512: f0a039d55a5f9c10d852a8e63807e6a40b8d72dc90f9fa3708feacc9a8349d75f30964d46487ef1dd95cd1235c63b9bdcee43f9f7fc19167371ec031bc24ce09
+Homepage: https://github.com/ZuechB/ZuechOS
+Description: Quasar's game controller support
+ udev rules for game controllers and the uinput module (Steam Input).
+
+Package: quasar-gaming
+Architecture: all
+Version: 0.24.0
+Priority: optional
+Section: misc
+Maintainer: Quasar <packages@quasar.invalid>
+Installed-Size: 2
+Filename: pool/main/quasar-gaming/quasar-gaming_0.24.0_all.deb
+Size: 1452
+MD5sum: 04f801febef947007d64d1a5f39db6be
+SHA1: 901e18124afe7d811cb1e3de2e9d92b97ad24be4
+SHA256: accd20124132fb00796c2175f83d5a436853eeb38044d3fa261759ff72903a62
+SHA512: e5f981cd0deedc7d08e2be15ad116d578ce8ecad16707014df852d548de092b83467d34a42caf463f52dbc891d8ffaddcfc0964c1a0a733ab068f2c25f647b82
+Homepage: https://github.com/ZuechB/ZuechOS
+Description: Quasar's game controller support
+ udev rules for game controllers and the uinput module (Steam Input).
+
+Package: quasar-gaming
+Architecture: all
+Version: 0.26.0
+Priority: optional
+Section: misc
+Maintainer: Quasar <packages@quasar.invalid>
+Installed-Size: 2
+Filename: pool/main/quasar-gaming/quasar-gaming_0.26.0_all.deb
+Size: 1448
+MD5sum: c03796e59b5aee6c42d6902c2222a423
+SHA1: 6fd96da2360ceb66cd8f9e7aa053098d343e1d5c
+SHA256: 478cdd98d9db1a64af09317c46191257b0191d80e1e173a93bb86620b9085a01
+SHA512: 3325e40d1788d568cd1cea268de77cce42cf193d22a85de9a5de092671d239ae8954f500713348f13dfffb4dc9b45343ae4f7243061a65df6996de828475e07c
+Homepage: https://github.com/ZuechB/ZuechOS
+Description: Quasar's game controller support
+ udev rules for game controllers and the uinput module (Steam Input).
+
+Package: quasar-legacy-apps
+Architecture: amd64
+Version: 0.22.0
+Priority: optional
+Section: misc
+Maintainer: Quasar <packages@quasar.invalid>
+Installed-Size: 147810
+Depends: libicu76, libssl3t64, libfontconfig1, libfreetype6, libx11-6, libxext6, libxrender1, libxrandr2, libxi6, libxcursor1, libice6, libsm6, libxkbcommon0, libgl1, libegl1, zlib1g
+Filename: pool/main/quasar-legacy-apps/quasar-legacy-apps_0.22.0_amd64.deb
+Size: 43357448
+MD5sum: 58b897973e7623739091d1aea254243d
+SHA1: 0544536c88e224a8e9bb5e454326e9af74f472d9
+SHA256: 655f363c302e5b5695cf7777eb8fb1d74debd93d6b1d968c0e22ac67caeab13b
+SHA512: a928bfe619d992324497d048ad712f3fe7a622965dee513f8b2ad5294052ce6d5ecc1c5ad69e00faec135c54e3df84d7163cef725e573ec98bd6182ab7702253
+Homepage: https://github.com/ZuechB/ZuechOS
+Description: Quasar's Avalonia apps
+ The Text Editor and Photos (under XWayland until they are ported) and the 
+ installer's disk backend.
+
+Package: quasar-legacy-apps
+Architecture: amd64
+Version: 0.24.0
+Priority: optional
+Section: misc
+Maintainer: Quasar <packages@quasar.invalid>
+Installed-Size: 147810
+Depends: libicu76, libssl3t64, libfontconfig1, libfreetype6, libx11-6, libxext6, libxrender1, libxrandr2, libxi6, libxcursor1, libice6, libsm6, libxkbcommon0, libgl1, libegl1, zlib1g
+Filename: pool/main/quasar-legacy-apps/quasar-legacy-apps_0.24.0_amd64.deb
+Size: 43364096
+MD5sum: 65d33a12989245f762b33b0faff0d9e7
+SHA1: ed0f0f6b38de0f75350cd030a49137cf6039d0c1
+SHA256: 95c1b4d869770800253d4b8c2aeb2acc0948c932e927225107ab82083cc578b4
+SHA512: e7e31a1bb46765dc50cbfe8f8287f3c03d1984f1e585dfd4b1a8af00f27697eee0ae5ef93f94df4a39bf1837f6f415658ffc9cbd2690669359c5590ff5b9db7f
+Homepage: https://github.com/ZuechB/ZuechOS
+Description: Quasar's Avalonia apps
+ The Text Editor and Photos (under XWayland until they are ported) and the 
+ installer's disk backend.
+
+Package: quasar-legacy-apps
+Architecture: amd64
+Version: 0.26.0
+Priority: optional
+Section: misc
+Maintainer: Quasar <packages@quasar.invalid>
+Installed-Size: 147826
+Depends: libicu76, libssl3t64, libfontconfig1, libfreetype6, libx11-6, libxext6, libxrender1, libxrandr2, libxi6, libxcursor1, libice6, libsm6, libxkbcommon0, libgl1, libegl1, zlib1g
+Filename: pool/main/quasar-legacy-apps/quasar-legacy-apps_0.26.0_amd64.deb
+Size: 43369516
+MD5sum: eae9dde5014d46cc547509db9334d37b
+SHA1: ab894465a251c27e6f01153c73c32461e1b00b72
+SHA256: 4ed2ef55b81b8ee983729892c0fdfbfa4cebd70bf1ef32dc887508af5fe71cbb
+SHA512: c95ca8e476949d392f1bfd5f0176a83edbbf74a0018627efc386b1a53186cf75e622063c76db51285a868b62c846e70be487cf17b663030103aac6fd77a184db
+Homepage: https://github.com/ZuechB/ZuechOS
+Description: Quasar's Avalonia apps
+ The Text Editor and Photos (under XWayland until they are ported) and the 
+ installer's disk backend.
+
+Package: quasar-live
+Architecture: all
+Version: 0.22.0
+Priority: optional
+Section: misc
+Maintainer: Quasar <packages@quasar.invalid>
+Installed-Size: 3
+Depends: sudo, polkitd
+Filename: pool/main/quasar-live/quasar-live_0.22.0_all.deb
+Size: 2292
+MD5sum: 7b0c98933f08bdf586ee02c2a902cb70
+SHA1: 58119b4681fd06872ebf7f4190e8ab0386c1796c
+SHA256: 93a987d7734758c897af0a262561db1e5874baebf753d1c9d1078dca65d8e825
+SHA512: eaf98e775c9fa3dda27bf5c8f5f8adc9261a9634e2339fa16e0b702c9e22b42bb2b691ccaa24c66613353b1aa4304b18d6118c0e4055cdeecb821d8f8090d003
+Homepage: https://github.com/ZuechB/ZuechOS
+Description: The Quasar live session's grants
+ Passwordless sudo and polkit for the live USB's account, and its "Install 
+ Quasar" launcher. Only the live image has this package; the installer 
+ purges it.
+
+Package: quasar-live
+Architecture: all
+Version: 0.24.0
+Priority: optional
+Section: misc
+Maintainer: Quasar <packages@quasar.invalid>
+Installed-Size: 3
+Depends: sudo, polkitd
+Filename: pool/main/quasar-live/quasar-live_0.24.0_all.deb
+Size: 2292
+MD5sum: f4dd75d62632b97b18e2496a999f67e7
+SHA1: b53769dc9d56cfaab2a77a95bed098f992489297
+SHA256: eadf6b2be0580a2d1e9f0a3763f86cd4c30ac26e105b8f8e1eb2f34d51cf18ca
+SHA512: 3541c4c8ff83df70e2a79dc90192033e0edde240281fddec3346bbcffca9ce63af0eb933d3d0b6cb58d4fd28698fd9726aeaff2f447e79f719eea46c037f89cd
+Homepage: https://github.com/ZuechB/ZuechOS
+Description: The Quasar live session's grants
+ Passwordless sudo and polkit for the live USB's account, and its "Install 
+ Quasar" launcher. Only the live image has this package; the installer 
+ purges it.
+
+Package: quasar-live
+Architecture: all
+Version: 0.26.0
+Priority: optional
+Section: misc
+Maintainer: Quasar <packages@quasar.invalid>
+Installed-Size: 3
+Depends: sudo, polkitd
+Filename: pool/main/quasar-live/quasar-live_0.26.0_all.deb
+Size: 2288
+MD5sum: ad30dae7042dc73ce43a7fb5b2be473d
+SHA1: 3dfe13dbc508e8bd7fee9109b253d98928c96f49
+SHA256: b8d427ef6071e5d4389d31d795e56c0dfe98825d18c2a93166fb747744bd64d5
+SHA512: 31afd83f56f9b0eb7d9494c916787c87e6bb29c5cbfd894ee6ea30406a01180ea7ffc4f17f53a4394413870e6c6c47679ed96fe18377208a6a89b0b0ecd7055d
+Homepage: https://github.com/ZuechB/ZuechOS
+Description: The Quasar live session's grants
+ Passwordless sudo and polkit for the live USB's account, and its "Install 
+ Quasar" launcher. Only the live image has this package; the installer 
+ purges it.
+
+Package: quasar-native
+Architecture: amd64
+Version: 0.22.0
+Priority: optional
+Section: misc
+Maintainer: Quasar <packages@quasar.invalid>
+Installed-Size: 1462
+Depends: libc6, libgcc-s1, libjpeg62-turbo, libpixman-1-0, libqt6core6t64, libqt6gui6, libqt6qml6, libqt6quick6, libstdc++6, libvterm0, libwayland-client0, libxkbcommon0, qt6-base-private-abi (= 6.8.2), qt6-waylandclient-private-abi (= 6.8.2)
+Filename: pool/main/quasar-native/quasar-native_0.22.0_amd64.deb
+Size: 497676
+MD5sum: 3ebb0c1b00b5ac641c5e7fd122c41f0e
+SHA1: d0afbab1ad670ab12e70b60ac61a57e8b833d1c7
+SHA256: f9b8798a99dc26b3acff2ee19017525d4bcbf9fd3ed542fbd8aa4520fecd0f30
+SHA512: 1523264f42544fb07513b6d82f90f731409e40648886563771e6fa0f63118e1aef5245f6876e0ca55e191517ec42fc71be88ce2df38e1a31070e9c5f8d9262bc
+Homepage: https://github.com/ZuechB/ZuechOS
+Description: Quasar's native QML modules
+ Quasar.Native (the Terminal's engine) and Quasar.Native.Window (rounded app 
+ windows), Vault's browser relay and Command Deck's screen engine.
+
+Package: quasar-native
+Architecture: amd64
+Version: 0.24.0
+Priority: optional
+Section: misc
+Maintainer: Quasar <packages@quasar.invalid>
+Installed-Size: 1462
+Depends: libc6, libgcc-s1, libjpeg62-turbo, libpixman-1-0, libqt6core6t64, libqt6gui6, libqt6qml6, libqt6quick6, libstdc++6, libvterm0, libwayland-client0, libxkbcommon0, qt6-base-private-abi (= 6.8.2), qt6-waylandclient-private-abi (= 6.8.2)
+Filename: pool/main/quasar-native/quasar-native_0.24.0_amd64.deb
+Size: 497620
+MD5sum: f3f876b96d6e5107fa586be45934707c
+SHA1: e836c3cd317b37aa8b3992c4ebd69b886b156cff
+SHA256: 5aa889e53b133ae4b058c8d6467001da58ff579348ba71f0c5735ced54f468e9
+SHA512: 691c947016d3843fd1ac192b7c829f6d2f8cb6f83b332f800781d211d23d7ffed69989bedb0118b548f87f44815ebb95a61ffe467bd2d878a508964d304891b9
+Homepage: https://github.com/ZuechB/ZuechOS
+Description: Quasar's native QML modules
+ Quasar.Native (the Terminal's engine) and Quasar.Native.Window (rounded app 
+ windows), Vault's browser relay and Command Deck's screen engine.
+
+Package: quasar-native
+Architecture: amd64
+Version: 0.26.0
+Priority: optional
+Section: misc
+Maintainer: Quasar <packages@quasar.invalid>
+Installed-Size: 2850
+Depends: libc6, libgcc-s1, libglib2.0-0t64, libjpeg62-turbo, libopus0, libpipewire-0.3-0t64, libpixman-1-0, libpng16-16t64, libqt6core6t64, libqt6gui6, libqt6qml6, libqt6quick6, libstdc++6, libva-drm2, libva2, libvterm0, libwayland-client0, libx264-164, libxkbcommon0, libyuv0, qt6-base-private-abi (= 6.8.2), qt6-waylandclient-private-abi (= 6.8.2)
+Filename: pool/main/quasar-native/quasar-native_0.26.0_amd64.deb
+Size: 850712
+MD5sum: 5cf7dfd98d257ffed7045821ffa2a404
+SHA1: 08116b0a0115a69b40f366f573035b636c1285c8
+SHA256: 018f18d4ee4e2b1712c4e5700dda7d4fa77f6e45a2b5511d5d085026ca0f9488
+SHA512: 97c9d2a73da9161c9b2adf47d4a21f5f05346ff303a5d1391cad6ef1ba3bda83a10fdd0f7438179f6804169399a4393ada51ae6a123a74571c7c12be21a4016a
+Homepage: https://github.com/ZuechB/ZuechOS
+Description: Quasar's native QML modules
+ Quasar.Native (the Terminal's engine) and Quasar.Native.Window (rounded app 
+ windows), Vault's browser relay, Command Deck's screen engine and the 
+ interface-sound player.
+
+Package: quasar-search-model
+Architecture: all
+Version: 1
+Priority: optional
+Section: misc
+Maintainer: Quasar <packages@quasar.invalid>
+Installed-Size: 88287
+Filename: pool/main/quasar-search-model/quasar-search-model_1_all.deb
+Size: 82056376
+MD5sum: 37ce4a477c5b81c5a3286b8fa5bee652
+SHA1: f1f436cb76ece7185759af2c8c17a10abfc3c7b6
+SHA256: f8153ab914ff8b41cc2b92e8f1c4464333047696f1965bd51ca2893a8828206d
+SHA512: c559458b25fe009781008dc77a97ab59e83a7df718077e0f3a218ca368f58a121096fa0826f41930fa5e583ccc9c71df40cc2f9a7a477029e6ea517bfbf6077c
+Homepage: https://github.com/ZuechB/ZuechOS
+Description: Quasar's local search model
+ all-MiniLM-L6-v2 (ONNX), the model local semantic file search runs on this 
+ PC.
+
+Package: quasar-shell-0.22.0
+Architecture: all
+Version: 0.22.0
+Priority: optional
+Section: misc
+Maintainer: Quasar <packages@quasar.invalid>
+Installed-Size: 6929
+Filename: pool/main/quasar-shell-0.22.0/quasar-shell-0.22.0_0.22.0_all.deb
+Size: 2722536
+MD5sum: e4dacef17e741e53a075a3d7ca0ff323
+SHA1: 328de093bd47270cb874a0818c6fb59ec67bf316
+SHA256: 3c72e90a696653783725446babe4e5740e35a094c46be5d44534de333dcdd237
+SHA512: 5f91e193e27cc5065a68d9d12c6598570e64e0d780832ec6a6041e10d022aa7bfbb0b5bc0029b9244fbb5b25c980fd3652b84b8d1acc21d68162250974cb8f9d
+Homepage: https://github.com/ZuechB/ZuechOS
+Description: Quasar 0.22.0's shell, design system and apps
+ The QML of the Quasar desktop, its apps and the sign-in screen, as one 
+ version. Updates install the next version next to it; the PC switches at 
+ its next start.
+
+Package: quasar-shell-0.24.0
+Architecture: all
+Version: 0.24.0
+Priority: optional
+Section: misc
+Maintainer: Quasar <packages@quasar.invalid>
+Installed-Size: 7015
+Filename: pool/main/quasar-shell-0.24.0/quasar-shell-0.24.0_0.24.0_all.deb
+Size: 2736460
+MD5sum: 38a708effc98510ef3657db37ca2d379
+SHA1: 6e986ab34a1d447c499883cd52c1ba4b5f5a952d
+SHA256: 1baf91c2c44b14c6b493a9d48550d6f0e3f140608c8e1c3c695f61d05bebbea5
+SHA512: d3a46aaf6650677310992b35e5d2faaea232ae5b11c24bee7391824755a3099308929530cc9f63122abade1f6ff8aad72b7fcea9b19116547f7df68b46ef532e
+Homepage: https://github.com/ZuechB/ZuechOS
+Description: Quasar 0.24.0's shell, design system and apps
+ The QML of the Quasar desktop, its apps and the sign-in screen, as one 
+ version. Updates install the next version next to it; the PC switches at 
+ its next start.
+
+Package: quasar-shell-0.26.0
+Architecture: all
+Version: 0.26.0
+Priority: optional
+Section: misc
+Maintainer: Quasar <packages@quasar.invalid>
+Installed-Size: 13004
+Filename: pool/main/quasar-shell-0.26.0/quasar-shell-0.26.0_0.26.0_all.deb
+Size: 5706108
+MD5sum: 405f2d3ab1069a66ee759d5af9f7c89b
+SHA1: 3fc2b834500f3e462e05f65bc23ab63574f038dc
+SHA256: e7b04e9649c1fb7be5bbc18d4d848dd19e64dacbac0aa721df06e638f1606ad9
+SHA512: 3a51092519c94501e5664aa59eb617de7f3301f17b05f11ae0b17c64fbc2f991ff21cbffc06bda6f9c0662f2f7a03d6a7ed7e770bd3bff39bb4a9982cb37d9f3
+Homepage: https://github.com/ZuechB/ZuechOS
+Description: Quasar 0.26.0's shell, design system and apps
+ The QML of the Quasar desktop, its apps and the sign-in screen, as one 
+ version. Updates install the next version next to it; the PC switches at 
+ its next start.
+
+Package: quasar-shell
+Architecture: all
+Version: 0.22.0
+Priority: optional
+Section: misc
+Maintainer: Quasar <packages@quasar.invalid>
+Installed-Size: 1
+Depends: quasar-shell-0.22.0 (= 0.22.0)
+Filename: pool/main/quasar-shell/quasar-shell_0.22.0_all.deb
+Size: 1508
+MD5sum: 127d9c65083ab29f79a0a162b9fe6634
+SHA1: 7b66893886272c73a75b7be615681518e563342c
+SHA256: 58258e748e6395243a52b7a4db828f5a98533dc774b4170eca60115459241590
+SHA512: 6b05cd1c28026aa63e6169f73ccc8b8fa25f162ba12eb62d0f03f595181c3545452f4684965347b7d770d861563e91dda42b4ffbfae2bdeaa2db86bff5abb5d6
+Homepage: https://github.com/ZuechB/ZuechOS
+Description: Quasar's shell, at its newest version
+ Points /usr/share/quasar at the shell tree in use and provides the apps' 
+ commands.
+
+Package: quasar-shell
+Architecture: all
+Version: 0.24.0
+Priority: optional
+Section: misc
+Maintainer: Quasar <packages@quasar.invalid>
+Installed-Size: 1
+Depends: quasar-shell-0.24.0 (= 0.24.0)
+Filename: pool/main/quasar-shell/quasar-shell_0.24.0_all.deb
+Size: 1512
+MD5sum: 274992c147fe014a0a2dcb0d1b1a1130
+SHA1: e0f355d163c8ebea55f106466a8caaa8d29097c0
+SHA256: 4f35cbd4b495eb9a64f8b54bece9583828207c73bf4e8048a88724113f5c7628
+SHA512: f996d280ed8f53dbe8adcbc9c5c0dc09d191acc246ada9ff005f68039389b575380c1edfff59e55ed0b51375398452411434e5ba10eff963302bb368326f82d6
+Homepage: https://github.com/ZuechB/ZuechOS
+Description: Quasar's shell, at its newest version
+ Points /usr/share/quasar at the shell tree in use and provides the apps' 
+ commands.
+
+Package: quasar-shell
+Architecture: all
+Version: 0.26.0
+Priority: optional
+Section: misc
+Maintainer: Quasar <packages@quasar.invalid>
+Installed-Size: 1
+Depends: quasar-shell-0.26.0 (= 0.26.0)
+Filename: pool/main/quasar-shell/quasar-shell_0.26.0_all.deb
+Size: 1540
+MD5sum: 61aec8a053f4105a27874490b2a3686e
+SHA1: f7ff851fd2571f14279c722433a40a6d26a78c59
+SHA256: bcf68c79d0b97c9a72c69bef583265b172ad90b0532804e01248d3068fad44c4
+SHA512: dc9c5b99418e7844f963bf6f0488802954bb60d1e7c83a26a6a274d59feda82ca1c5040572f3844aa13ebdb2caf42181afa215b6578b59f85b780b1bd069644f
+Homepage: https://github.com/ZuechB/ZuechOS
+Description: Quasar's shell, at its newest version
+ Points /usr/share/quasar at the shell tree in use and provides the apps' 
+ commands.
+
+Package: quasar-store-catalog
+Architecture: all
+Version: 0.22.0
+Priority: optional
+Section: misc
+Maintainer: Quasar <packages@quasar.invalid>
+Installed-Size: 9218
+Filename: pool/main/quasar-store-catalog/quasar-store-catalog_0.22.0_all.deb
+Size: 6096140
+MD5sum: c5c8e845c344aa42a5797de27c7fb2ad
+SHA1: f428f403c54b5e261015680aa0b4c3838b1a254c
+SHA256: 3af640262460ca140f6c23ece4f51bd9dc9fc140ef631df724f8f158ef05fac2
+SHA512: 59b507ad3b11d9dea6da3bd58e450b54ae5f3a31cf48f75fedc2c49ba12de77ee4b262d3e6ff5f102168e706aabd7f0b2944189ce8e46a031cf6f31257c91b23
+Homepage: https://github.com/ZuechB/ZuechOS
+Description: Quasar Store's catalog
+ Every Flathub app (descriptions, sizes, privacy labels, icons) and Quasar's 
+ own picks, as the Store shows them offline, plus the recipes quasar-pkg 
+ installs Debian entries from.
+
+Package: quasar-store-catalog
+Architecture: all
+Version: 0.24.0
+Priority: optional
+Section: misc
+Maintainer: Quasar <packages@quasar.invalid>
+Installed-Size: 9227
+Filename: pool/main/quasar-store-catalog/quasar-store-catalog_0.24.0_all.deb
+Size: 6103376
+MD5sum: e30fb730d73e9ad01b7db5f03b241bbd
+SHA1: db020013f786646fe37d1387d723992774c8e3ab
+SHA256: 21e7d213b3c8a55c62a2e9e6a1de611aebb71947b0de09cc1254ccd59777d24c
+SHA512: 0abe762c35ad65a8e125a2c13228fb0bba10bdb428d629e11f3bb4de09d9edbb8931b96a50cfee1142850f644dc6c5deeea0af5dc3c18d49bd294fabb68dde7b
+Homepage: https://github.com/ZuechB/ZuechOS
+Description: Quasar Store's catalog
+ Every Flathub app (descriptions, sizes, privacy labels, icons) and Quasar's 
+ own picks, as the Store shows them offline, plus the recipes quasar-pkg 
+ installs Debian entries from.
+
+Package: quasar-store-catalog
+Architecture: all
+Version: 0.26.0
+Priority: optional
+Section: misc
+Maintainer: Quasar <packages@quasar.invalid>
+Installed-Size: 9232
+Filename: pool/main/quasar-store-catalog/quasar-store-catalog_0.26.0_all.deb
+Size: 6107768
+MD5sum: e2df6f56918664befab58d04fcaf98e4
+SHA1: 37c180a6ffff85a400493d35cf4487ec77b4486c
+SHA256: e8a22e083742f157f86a5daee366b549042bc99a8f95a9ccfd45e84a88e9537d
+SHA512: 7885a1fec79789758875509608f1dd6b82148ccbd4910f61344cf72cbdb4425a74c18e9e9fad3ec5944b5bb1e7cf727046443da8ed4ecee45c52a870477cff25
+Homepage: https://github.com/ZuechB/ZuechOS
+Description: Quasar Store's catalog
+ Every Flathub app (descriptions, sizes, privacy labels, icons) and Quasar's 
+ own picks, as the Store shows them offline, plus the recipes quasar-pkg 
+ installs Debian entries from.
+
