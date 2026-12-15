@@ -1,0 +1,21 @@
+Architectures: amd64
+Codename: trixie
+Components: main
+Date: Tue, 15 Dec 2026 22:22:18 +0000
+Valid-Until: Sat, 13 Feb 2027 22:22:18 +0000
+Description: Quasar's own packages
+Label: Quasar
+Origin: Quasar
+Suite: trixie
+SHA256:
+ 294f94c1ab69c32ce875e14798fd8ff99709cff4e12f5980619e0a9b3a41b1e6             1624 Release
+ aba2565013463e592066469869a8db5ed5c876c8621dd3709bff1ea531302f36            60540 main/binary-amd64/Packages
+ 451720e3f08c54e7e1627980070f468f14348eee0353a935c49b95f92a18429d            15658 main/binary-amd64/Packages.gz
+ 336c8355d792f8f52eeffb1e743d58ea64b4ccfd4e8f9b538b28f8bfd4af67da            13812 main/binary-amd64/Packages.xz
+ b75bae980b612370b9a340ebb14173099621fc1e540267e04352b28d1b37ab51            30297 main/quasar/whatsnew.json
+SHA512:
+ 42be924beb5296612099c43a38dc81e85b10cde275d6296ec5e27a6397d8eb584ae705f00a1584cc5a189dc2e6d7497f4f71848758e555c126a0cbc4737abaec             1624 Release
+ c18672b95fef78a950f0eb7b03f69f8c8a216eee946d5b5cd2af89fa4cde74ffd1b18edaef6d04835360385426703b455c544ec45dcda925b19cf07b8d061e77            60540 main/binary-amd64/Packages
+ 3a5cb9aae2ee482fd5ec120ebd5dbe73a47b675e0f48eee9d4c89efb9f982fa79f3877adca3b9d0174b69e90101ec3be5fcf00211f977769673ee1eb52785420            15658 main/binary-amd64/Packages.gz
+ 09a52fa153be54d872354c636d408a504adcd01d278b071cfd0dc91588ec8797744d30e3c980b3153496e65cde82109da1aea79a517883ff4b7d9fddbd32a673            13812 main/binary-amd64/Packages.xz
+ b777128ee394a4b901b3aa359c944c987033bde316b8b2998814c59353d82f71a03b4a4177adea1be5cd26f8fe913a55f50f4bae5b51c7c55f2914a581923bb0            30297 main/quasar/whatsnew.json
