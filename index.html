@@ -1,0 +1,11 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>Quasar packages</title>
+<h1>Quasar packages</h1>
+<p>The apt repository Quasar PCs update from: 63 packages, signed Wed, 30 Dec 2026 17:22:03 +0000, valid until Sun, 28 Feb 2027 17:22:03 +0000.</p>
+<p>Signing key <code>AAE6A94C060B4BB533CEACC191D97A90671E78ED</code> (<a href="quasar-archive-keyring.asc">quasar-archive-keyring.asc</a>).
+Installed PCs already have it; they accept nothing it didn't sign.</p>
+<h2>A PC that no longer gets Quasar updates</h2>
+<p>PCs installed with the earlier key <code>C1A10521D8588C4243A7690986F91A417DACFF42</code> need the new one once. Paste this into the PC's
+Terminal and check that it shows the signing key above:</p>
+<pre style="white-space: pre-wrap">K=$(mktemp) &amp;&amp; curl -fsSLo "$K" https://zuechb.github.io/quasar-apt/quasar-archive-keyring.asc &amp;&amp; echo "fa119c81c75f09de1a7c117d2d18e5570fb14237d80226c8792718bfa98987e1  $K" | sha256sum -c --quiet &amp;&amp; gpg --show-keys "$K" &amp;&amp; sudo install -m 644 "$K" /usr/share/keyrings/quasar-archive-keyring.asc &amp;&amp; sudo /usr/libexec/quasar/quasar-update check &amp;&amp; echo 'Ready: open Settings, Updates.'</pre>

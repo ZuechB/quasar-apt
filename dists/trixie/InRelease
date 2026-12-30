@@ -1,0 +1,31 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Architectures: amd64
+Codename: trixie
+Components: main
+Date: Wed, 30 Dec 2026 17:22:03 +0000
+Valid-Until: Sun, 28 Feb 2027 17:22:03 +0000
+Description: Quasar's own packages
+Label: Quasar
+Origin: Quasar
+Suite: trixie
+SHA256:
+ 944d148ac05ce697f904b5aee9e67bb31607b73d70ef862c6b1413c0b870d7bb             1624 Release
+ dc45630b7c7b62dfa8015a8e5a6600844009deb746542ec6a3733c5086fd6669            75748 main/binary-amd64/Packages
+ da1f2c0e56f8e71b324e8d4b61c9fe0874b61179c20045fff51b0c75ba4017da            18262 main/binary-amd64/Packages.gz
+ 2b56ae921eaefb1eaff19a013c876c7b83212f928038bdbc4663811c672bb49f            16064 main/binary-amd64/Packages.xz
+ ca06d330d629b717e3628dc7ca756d9297f6c9b0bdcdd3459b2b6359f448d757            66844 main/quasar/whatsnew.json
+SHA512:
+ 4e8a99efc7d902187e9ce8e2923b720594ba9ca7d77f185c2f72951b793b30b3a30a1ff7a4294b0ad74db14dafd614711baed4ab8d8d5f73006b98a2f66e1c44             1624 Release
+ e3afb513377f189b10721f7a8d13e0f00e2404bb9fcfab59d349934499a7d13607aeea2f7a65ef35ec8d20f4e21598414d72a37f58695a76ddbccea9aa5e62a8            75748 main/binary-amd64/Packages
+ 27f6c47317ee86c55bab7ce77ea34e1b5030d27e725e8eacd874ba8f61895be05c7d6191c3f157c7e213b36e9cb3a819c50efa97ef3973d79d5e0549bd98559c            18262 main/binary-amd64/Packages.gz
+ 7432c484c54b6a3d894fef907c384f9322229d30f65ae6d3cda85252781391bbdb672871eccbf084cc2c23bf2d713ad8872de594a50f3bf4480d108356978385            16064 main/binary-amd64/Packages.xz
+ f6960c2a7e6190d6ff3088350fd5145bae0195e2f624b977f3bdd9b3d168949f148802cfeaa34a6e4e926bab180eb9c6101b88a609c16500694aba4b72212356            66844 main/quasar/whatsnew.json
+-----BEGIN PGP SIGNATURE-----
+
+iHUEARYKAB0WIQSq5qlMBgtLtTPOrMGR2XqQZx547QUCazU9vAAKCRCR2XqQZx54
+7RzhAQCIz4lNbBYM7NsSZFR4D4IyEmcf/TFUS4lJlBJe4zjLzAEAwXQlUr8EI8Gb
+M6cN6FVpqGyR5p6EK6x2kKl2uu0BhAQ=
+=xDb6
+-----END PGP SIGNATURE-----
